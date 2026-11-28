@@ -395,6 +395,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.84,
     "video_file": "podcast_ep44_20261128_000849.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 45,
+    "topic": "The Gentle Art of 'Aurorium': Crafting Vocabulary for Soft, Diffused Light and Its Emotional Resonance",
+    "date": "2026-11-28T22:48:45.340992",
+    "duration_sec": 1191.43,
+    "duration_min": 19.86,
+    "video_file": "podcast_ep45_20261128_223135.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
