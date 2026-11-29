@@ -403,5 +403,14 @@
     "duration_min": 19.86,
     "video_file": "podcast_ep45_20261128_223135.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "The Ebb and Flow of Emotion: Mastering Nuanced Vocabulary for Inner Landscapes",
+    "date": "2026-11-29T23:02:03.387794",
+    "duration_sec": 1229.06,
+    "duration_min": 20.48,
+    "video_file": "podcast_ep46_20261129_224647.mp4",
+    "platform": "None"
   }
 ]
