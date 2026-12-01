@@ -413,6 +413,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.48,
     "video_file": "podcast_ep46_20261129_224647.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "The Gentle Art of 'Solitude Bloom': Cultivating Vocabulary for Self-Nourishment and Inner Peace",
+    "date": "2026-12-01T07:19:47.949488",
+    "duration_sec": 1303.25,
+    "duration_min": 21.72,
+    "video_file": "podcast_ep47_20261201_070856.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
