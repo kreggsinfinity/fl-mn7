@@ -422,6 +422,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.72,
     "video_file": "podcast_ep47_20261201_070856.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "The Gossamer Grammar of Gentle Narratives: Weaving Subtlety into Your Stories",
+    "date": "2026-12-02T14:15:29.201876",
+    "duration_sec": 1295.23,
+    "duration_min": 21.59,
+    "video_file": "podcast_ep48_20261202_140019.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
