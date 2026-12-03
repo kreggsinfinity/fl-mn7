@@ -431,6 +431,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.59,
     "video_file": "podcast_ep48_20261202_140019.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "The Whispering Old Lighthouse",
+    "date": "2026-12-03T18:55:32.142366",
+    "duration_sec": 1397.69,
+    "duration_min": 23.29,
+    "video_file": "podcast_ep49_20261203_184310.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
