@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.29,
     "video_file": "podcast_ep49_20261203_184310.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "The Gentle Art of 'Komorebi': Capturing Fleeting Sunlight Through Leaves",
+    "date": "2026-12-04T23:38:33.429442",
+    "duration_sec": 1251.38,
+    "duration_min": 20.86,
+    "video_file": "podcast_ep50_20261204_232420.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
