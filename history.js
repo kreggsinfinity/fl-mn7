@@ -449,6 +449,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.86,
     "video_file": "podcast_ep50_20261204_232420.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "The Alchemy of Ambiance: Crafting Vocabulary for Cozy Transitional Moments",
+    "date": "2026-12-05T22:57:52.933408",
+    "duration_sec": 1249.37,
+    "duration_min": 20.82,
+    "video_file": "podcast_ep51_20261205_224454.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
