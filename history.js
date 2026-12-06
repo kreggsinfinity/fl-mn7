@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.82,
     "video_file": "podcast_ep51_20261205_224454.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "The Gentle Murmur of Memories: Evocative Vocabulary for Nostalgic Recollections",
+    "date": "2026-12-06T23:10:44.107414",
+    "duration_sec": 1340.69,
+    "duration_min": 22.34,
+    "video_file": "podcast_ep52_20261206_225146.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
