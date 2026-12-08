@@ -466,5 +466,14 @@
     "duration_min": 22.34,
     "video_file": "podcast_ep52_20261206_225146.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 53,
+    "topic": "The Language of Quiet Delights: Unlocking Vocabulary for Small Joys and Subtle Pleasures",
+    "date": "2026-12-08T05:34:29.230347",
+    "duration_sec": 1221.41,
+    "duration_min": 20.36,
+    "video_file": "podcast_ep53_20261208_051637.mp4",
+    "platform": "None"
   }
 ]
