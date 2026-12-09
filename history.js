@@ -476,6 +476,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.36,
     "video_file": "podcast_ep53_20261208_051637.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 54,
+    "topic": "The Hush of Hidden Worlds: Vocabulary for Secret Gardens and Whispering Libraries",
+    "date": "2026-12-09T02:16:40.379096",
+    "duration_sec": 1222.85,
+    "duration_min": 20.38,
+    "video_file": "podcast_ep54_20261209_015941.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
