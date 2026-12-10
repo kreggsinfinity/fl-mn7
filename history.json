@@ -484,5 +484,14 @@
     "duration_min": 20.38,
     "video_file": "podcast_ep54_20261209_015941.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "The Sylvan Symphony: Unlocking Vocabulary for Enchanting Woodland Whispers",
+    "date": "2026-12-10T06:32:28.319864",
+    "duration_sec": 1245.84,
+    "duration_min": 20.76,
+    "video_file": "podcast_ep55_20261210_062108.mp4",
+    "platform": "None"
   }
 ]
