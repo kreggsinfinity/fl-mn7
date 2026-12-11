@@ -493,5 +493,14 @@
     "duration_min": 20.76,
     "video_file": "podcast_ep55_20261210_062108.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "The Glimmering Glossary of Gentle Gestures: Unlocking Nuance in Silent Communication",
+    "date": "2026-12-11T08:26:05.875673",
+    "duration_sec": 1277.02,
+    "duration_min": 21.28,
+    "video_file": "podcast_ep56_20261211_080837.mp4",
+    "platform": "None"
   }
 ]
