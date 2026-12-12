@@ -502,5 +502,14 @@
     "duration_min": 21.28,
     "video_file": "podcast_ep56_20261211_080837.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "The Luminous Tapestry: Weaving Vocabulary for Enchanting Evening Skies",
+    "date": "2026-12-12T08:30:11.902754",
+    "duration_sec": 1245.79,
+    "duration_min": 20.76,
+    "video_file": "podcast_ep57_20261212_081855.mp4",
+    "platform": "None"
   }
 ]
