@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.8,
     "video_file": "podcast_ep58_20261213_063228.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "The Antique Clockmaker's Workshop",
+    "date": "2026-12-14T06:50:22.431964",
+    "duration_sec": 1281.21,
+    "duration_min": 21.35,
+    "video_file": "podcast_ep59_20261214_063558.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
