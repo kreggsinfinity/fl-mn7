@@ -530,6 +530,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.35,
     "video_file": "podcast_ep59_20261214_063558.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 60,
+    "topic": "The Gentle Art of 'Umbra': Mastering Vocabulary for Enchanting Shadows and Subtle Mystery",
+    "date": "2026-12-15T13:08:57.349283",
+    "duration_sec": 1278.98,
+    "duration_min": 21.32,
+    "video_file": "podcast_ep60_20261215_125410.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
