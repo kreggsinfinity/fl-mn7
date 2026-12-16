@@ -538,5 +538,14 @@
     "duration_min": 21.32,
     "video_file": "podcast_ep60_20261215_125410.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "The Lullaby of Loam: Unlocking Vocabulary for Earthy Comforts & Gentle Growth",
+    "date": "2026-12-16T08:00:35.720278",
+    "duration_sec": 1265.09,
+    "duration_min": 21.08,
+    "video_file": "podcast_ep61_20261216_074442.mp4",
+    "platform": "None"
   }
 ]
