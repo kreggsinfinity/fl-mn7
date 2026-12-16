@@ -547,5 +547,14 @@
     "duration_min": 21.08,
     "video_file": "podcast_ep61_20261216_074442.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "The Glimmering Glossary of Gentle Ripples: Mastering Vocabulary for Serene Waterways",
+    "date": "2026-12-16T23:20:03.941014",
+    "duration_sec": 1164.53,
+    "duration_min": 19.41,
+    "video_file": "podcast_ep62_20261216_230942.mp4",
+    "platform": "None"
   }
 ]
