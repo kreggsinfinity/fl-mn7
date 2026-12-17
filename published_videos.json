@@ -556,5 +556,14 @@
     "duration_min": 19.41,
     "video_file": "podcast_ep62_20261216_230942.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "The Quiet Hum of Hearth & Home: Vocabulary for Comforting Domesticity",
+    "date": "2026-12-17T20:59:30.085220",
+    "duration_sec": 1283.9,
+    "duration_min": 21.4,
+    "video_file": "podcast_ep63_20261217_204050.mp4",
+    "platform": "None"
   }
 ]
