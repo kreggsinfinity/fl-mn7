@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.4,
     "video_file": "podcast_ep63_20261217_204050.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "The Weaver's Whisper: Crafting Vocabulary for Intricate Textures & Tactile Delights",
+    "date": "2026-12-18T20:55:12.970571",
+    "duration_sec": 1239.1,
+    "duration_min": 20.65,
+    "video_file": "podcast_ep64_20261218_204033.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
