@@ -574,5 +574,14 @@
     "duration_min": 20.65,
     "video_file": "podcast_ep64_20261218_204033.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "A Midnight Walk Through the Old Town",
+    "date": "2026-12-19T20:13:35.509807",
+    "duration_sec": 1401.02,
+    "duration_min": 23.35,
+    "video_file": "podcast_ep65_20261219_195503.mp4",
+    "platform": "None"
   }
 ]
