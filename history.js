@@ -584,6 +584,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.35,
     "video_file": "podcast_ep65_20261219_195503.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "The Secret Garden on the Hillside",
+    "date": "2026-12-20T20:31:27.353548",
+    "duration_sec": 1401.82,
+    "duration_min": 23.36,
+    "video_file": "podcast_ep66_20261220_201306.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
