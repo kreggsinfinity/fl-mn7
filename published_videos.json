@@ -601,5 +601,14 @@
     "duration_min": 19.91,
     "video_file": "podcast_ep67_20261221_231020.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "The Language of Lingering Twilight: Evocative Words for the Hour Between Day and Night",
+    "date": "2026-12-22T21:51:32.658065",
+    "duration_sec": 1263.69,
+    "duration_min": 21.06,
+    "video_file": "podcast_ep68_20261222_213644.mp4",
+    "platform": "None"
   }
 ]
