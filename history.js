@@ -611,6 +611,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.06,
     "video_file": "podcast_ep68_20261222_213644.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "The Lingering Melody of Silence: Mastering Vocabulary for Tranquil Respite",
+    "date": "2026-12-23T21:39:22.310953",
+    "duration_sec": 1139.28,
+    "duration_min": 18.99,
+    "video_file": "podcast_ep69_20261223_212619.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
