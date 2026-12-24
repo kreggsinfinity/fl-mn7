@@ -620,6 +620,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.99,
     "video_file": "podcast_ep69_20261223_212619.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "The Gentle Art of 'Chronos Whisper': Unlocking Vocabulary for the Passage of Time",
+    "date": "2026-12-24T21:36:26.235547",
+    "duration_sec": 1202.09,
+    "duration_min": 20.03,
+    "video_file": "podcast_ep70_20261224_212309.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
