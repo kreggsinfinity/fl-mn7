@@ -629,6 +629,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.03,
     "video_file": "podcast_ep70_20261224_212309.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "The Starlight Weaver: Crafting Vocabulary for Celestial Dreams",
+    "date": "2026-12-25T21:38:19.686757",
+    "duration_sec": 1181.86,
+    "duration_min": 19.7,
+    "video_file": "podcast_ep71_20261225_212450.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
