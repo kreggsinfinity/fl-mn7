@@ -637,5 +637,14 @@
     "duration_min": 19.7,
     "video_file": "podcast_ep71_20261225_212450.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 72,
+    "topic": "The Ethereal Echo: Vocabulary for Fading Sounds and Lingering Impressions",
+    "date": "2026-12-26T20:31:37.225245",
+    "duration_sec": 1188.43,
+    "duration_min": 19.81,
+    "video_file": "podcast_ep72_20261226_201456.mp4",
+    "platform": "None"
   }
 ]
