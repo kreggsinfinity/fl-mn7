@@ -647,6 +647,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.81,
     "video_file": "podcast_ep72_20261226_201456.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "The Lumina Bloom: Vocabulary for Soft, Shifting Light in Nature",
+    "date": "2026-12-27T21:04:21.418815",
+    "duration_sec": 1147.27,
+    "duration_min": 19.12,
+    "video_file": "podcast_ep73_20261227_205108.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
