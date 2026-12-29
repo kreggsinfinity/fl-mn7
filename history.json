@@ -655,5 +655,14 @@
     "duration_min": 19.12,
     "video_file": "podcast_ep73_20261227_205108.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 74,
+    "topic": "The Velvet Murmur: Vocabulary for Soft Sounds and Soothing Ambiance",
+    "date": "2026-12-29T00:57:32.722666",
+    "duration_sec": 1168.73,
+    "duration_min": 19.48,
+    "video_file": "podcast_ep74_20261229_004218.mp4",
+    "platform": "None"
   }
 ]
