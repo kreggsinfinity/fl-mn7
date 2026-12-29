@@ -664,5 +664,14 @@
     "duration_min": 19.48,
     "video_file": "podcast_ep74_20261229_004218.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "The Gentle Alchemy of 'Chiaroscuro': Painting with Light and Shadow in English",
+    "date": "2026-12-29T22:34:37.575848",
+    "duration_sec": 1190.04,
+    "duration_min": 19.83,
+    "video_file": "podcast_ep75_20261229_221755.mp4",
+    "platform": "None"
   }
 ]
