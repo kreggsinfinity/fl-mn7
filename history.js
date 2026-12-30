@@ -674,6 +674,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.83,
     "video_file": "podcast_ep75_20261229_221755.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "The Luminescence of Lunar Gardens: Vocabulary for Nocturnal Beauty",
+    "date": "2026-12-30T22:34:11.377859",
+    "duration_sec": 1371.65,
+    "duration_min": 22.86,
+    "video_file": "podcast_ep76_20261230_221606.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
