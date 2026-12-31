@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.86,
     "video_file": "podcast_ep76_20261230_221606.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "The Gossamer Glow: Unlocking Vocabulary for Subtle Illumination & Inner Radiance",
+    "date": "2026-12-31T22:11:57.612822",
+    "duration_sec": 1374.43,
+    "duration_min": 22.91,
+    "video_file": "podcast_ep77_20261231_220029.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
