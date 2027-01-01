@@ -692,6 +692,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.91,
     "video_file": "podcast_ep77_20261231_220029.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 78,
+    "topic": "The Whispering Willow's Wisdom: Unlocking Vocabulary for Gentle Resilience and Quiet Strength",
+    "date": "2027-01-01T22:34:47.711052",
+    "duration_sec": 1411.37,
+    "duration_min": 23.52,
+    "video_file": "podcast_ep78_20270101_222239.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
